@@ -1,0 +1,28 @@
+# Dependencies. Keep the leading slash: an unanchored vendor/ would also
+# ignore lib/plugin-update-checker/vendor/, which ships.
+/vendor/
+/node_modules/
+
+# Build output
+/build/
+*.zip
+
+# WordPress environment
+/.wp-env/
+.wp-env.override.json
+
+# Test output
+.phpunit.result.cache
+/coverage/
+/artifacts/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Claude Code: machine-specific permissions and local planning notes
+.claude/settings.local.json
+.claude/worktrees/
+plans/
