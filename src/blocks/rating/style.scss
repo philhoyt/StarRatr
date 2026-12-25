@@ -43,9 +43,21 @@
 
 /* ── Composer chip ──────────────────────────────────────────────────────── */
 
+/* No gap: the pointer is always over a star, so the preview below never flickers. */
 .starratr-chip__stars {
 	display: inline-flex;
-	gap: 0.125rem;
+}
+
+/*
+ * Hover preview: the star under the pointer and every star before it light
+ * up, and the ones after it dim, whatever the current rating is.
+ */
+.starratr-chip__stars:has(.starratr-chip__star:hover:not(:disabled)) .starratr-chip__star {
+	opacity: 1;
+}
+
+.starratr-chip__stars .starratr-chip__star:hover:not(:disabled) ~ .starratr-chip__star {
+	opacity: 0.25;
 }
 
 .starratr-chip__star {
@@ -63,10 +75,6 @@
 	font-size: 1.5rem;
 	line-height: 1;
 	cursor: pointer;
-
-	&:hover:not(:disabled) {
-		opacity: 1;
-	}
 
 	&:focus-visible {
 		outline: 2px solid currentcolor;
