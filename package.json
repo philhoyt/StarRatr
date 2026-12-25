@@ -1,6 +1,6 @@
 {
   "name": "starratr",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Rate posts from one to five stars, stored as a taxonomy.",
   "author": "philhoyt",
   "license": "GPL-2.0-or-later",

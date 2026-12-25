@@ -4,7 +4,7 @@ Tags: rating, stars, review, taxonomy, block
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 0.1.1
+Stable tag: 0.1.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,9 @@ Anyone who can edit posts. Only administrators can rename or delete the five rat
 They stay. Deleting the plugin removes only its own option. Define `STARRATR_REMOVE_DATA` as true in `wp-config.php` before deleting to remove the terms and the meta as well.
 
 == Changelog ==
+
+= 0.1.2 =
+* The Rating chip has a translatable name in QuickPostr's Chip Order setting (QuickPostr 0.24.0 or later).
 
 = 0.1.1 =
 * Hovering a star in the composer chip previews the rating: that star and the ones before it light up.
