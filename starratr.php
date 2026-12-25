@@ -3,7 +3,7 @@
  * Plugin Name:       StarRatr
  * Plugin URI:        https://github.com/philhoyt/StarRatr
  * Description:       Rate posts from one to five stars, stored as a taxonomy.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.7
  * Requires PHP:      8.1
  * Author:            Phil Hoyt
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'STARRATR_VERSION', '0.1.0' );
+define( 'STARRATR_VERSION', '0.1.1' );
 define( 'STARRATR_FILE', __FILE__ );
 define( 'STARRATR_PATH', plugin_dir_path( __FILE__ ) );
 define( 'STARRATR_URL', plugin_dir_url( __FILE__ ) );
