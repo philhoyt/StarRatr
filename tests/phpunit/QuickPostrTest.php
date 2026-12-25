@@ -57,6 +57,7 @@ class QuickPostrTest extends WP_UnitTestCase {
 			$extension['schema']
 		);
 		$this->assertEmpty( $extension['standalone'] ?? false, 'A rating is not a post by itself.' );
+		$this->assertSame( 'Rating', $extension['label'] );
 	}
 
 	public function test_script_and_style_handles_are_registered(): void {

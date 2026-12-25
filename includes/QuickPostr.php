@@ -73,6 +73,9 @@ final class QuickPostr {
 				'style'         => RatingBlock::STYLE_HANDLE,
 				'schema'        => self::schema(),
 				'save_callback' => array( self::class, 'save' ),
+				// The row name under Settings > QuickPostr > Chip Order
+				// (QuickPostr 0.24.0+; older versions ignore it).
+				'label'         => __( 'Rating', 'starratr' ),
 			)
 		);
 	}
