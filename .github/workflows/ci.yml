@@ -52,6 +52,9 @@ jobs:
       - name: Static analysis (phpstan)
         run: composer run analyse
 
+      - name: Mess detection (phpmd)
+        run: composer run mess
+
   js:
     name: JavaScript
     runs-on: ubuntu-latest
@@ -74,6 +77,9 @@ jobs:
 
       - name: Lint CSS
         run: npm run lint:css
+
+      - name: Duplication (jscpd)
+        run: npm run lint:dup
 
       - name: Unit tests (Jest)
         run: npm run test:unit
